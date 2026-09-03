@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-webhook-notifier
+      name: 'dsh-webhook-notifier'
