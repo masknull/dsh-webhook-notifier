@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Webhook Notifications",
+    "description": "Send custom HTTP notifications to a webhook when things happen in the harness."
+  }
+}
