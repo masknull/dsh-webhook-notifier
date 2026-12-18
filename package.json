@@ -1,6 +1,6 @@
 {
   "name": "dsh-webhook-notifier",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "回合完成时向 webhook 发送通知，支持 GET/POST、自定义字段、请求头、发送日志",
   "type": "module",
   "main": "lib/index.js",
@@ -17,7 +17,7 @@
     "locale/*.json"
   ],
   "engines": {
-    "dsh": ">=0.1.5-rc.2"
+    "dsh": ">=0.3.0-rc.1"
   },
   "dsh": {
     "client": {
@@ -33,9 +33,9 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-client-ui-primitives": "*",
-    "@deepseek-ai/dsh-client-ui-slots": "*",
-    "@deepseek-ai/schemastery": "*"
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.3.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.20.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-client-ui-primitives": {
